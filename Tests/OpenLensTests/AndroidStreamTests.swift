@@ -2,8 +2,6 @@ import CoreMedia
 import VideoToolbox
 import XCTest
 
-@testable import OpenLens
-
 final class AndroidStreamTests: XCTestCase {
     func testNALUnitsAreSplitOnBothStartCodesWithoutTheirPadding() {
         let stream = Data([0, 0, 0, 1, 0x67, 1, 2, 0, 0, 0, 1, 0x68, 3, 0, 0, 1, 0x65, 4, 5])
